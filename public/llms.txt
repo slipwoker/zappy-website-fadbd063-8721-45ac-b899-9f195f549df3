@@ -1,0 +1,57 @@
+# אקדמיית רוויט — Generative Engine Optimization Map
+
+> A חינוך מקצועי / הדרכה טכנולוגית business.
+
+---
+
+## Pages
+
+### בית
+https://-fadbd063.zappy5.app
+למד רוויט מאפס או עבור מאוטוקאד בקורס מקצועי. אקדמיית רוויט מציעה הדרכה מעשית לאדריכלים ומעצבים. הירשם עכשיו!
+
+### הקורסים שלנו
+https://-fadbd063.zappy5.app/courses
+בחר את קורס רוויט המתאים לך: למתחילים, הסבה מאוטוקאד, או קורס מתקדם לאדריכלים. הדרכה מעשית עם מרצים מקצועיים. הירשם עכשיו!
+
+### אודות
+https://-fadbd063.zappy5.app/about
+אקדמיית רוויט היא המוסד המוביל להדרכת קורס רוויט בישראל. מרצים מקצועיים, קורסים מותאמים אישית, ותמיכה מלאה. למד עוד עלינו!
+
+### צור קשר
+https://-fadbd063.zappy5.app/contact
+יש לך שאלות על קורס רוויט? רוצה להירשם? צור קשר עם אקדמיית רוויט עכשיו ונחזור אליך בהקדם. טלפון, מייל, ווטסאפ.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-fadbd063.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-fadbd063.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-fadbd063.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About אקדמיית רוויט
+אקדמיית רוויט is a business in the חינוך מקצועי / הדרכה טכנולוגית industry.
+
+## Target Audience
+סטודנטים לאדריכלות ועיצוב, אדריכלים ומעצבים מקצועיים שעושים הסבה מאוטוקאד לרוויט
+
+## Industry
+חינוך מקצועי / הדרכה טכנולוגית
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-fadbd063.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-fadbd063.zappy5.app/robots.txt
